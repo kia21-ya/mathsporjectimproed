@@ -107,3 +107,4 @@ def frontend_fallback(path: str):
     if FRONTEND.resolve() in candidate.parents and candidate.exists() and candidate.is_file():
         return FileResponse(candidate)
     return FileResponse(FRONTEND / "index.html")
+#By Ryan Samanta 
