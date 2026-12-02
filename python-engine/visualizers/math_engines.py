@@ -268,3 +268,4 @@ def lorenz_attractor(
         "fps": 60,
         "parameters": {"sigma": sigma, "rho": rho, "beta": beta, "dt": dt},
     }
+#by Ryan Samanta 
