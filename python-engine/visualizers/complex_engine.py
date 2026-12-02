@@ -344,3 +344,4 @@ def trig_complex_plot(expression: str, x_min=-10, x_max=10, y_min=-10, y_max=10,
             "showlegend": True
         }
     }
+    #By Ryan Samanta 
